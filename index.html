@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lao American Deportation Resource Hub</title>
+  <meta name="description" content="Critical resources, legal guidance, and support for Lao Americans facing detention and deportation." />
+  <meta property="og:title" content="Lao American Deportation Resource Hub" />
+  <meta property="og:description" content="Legal resources, steps, documents, and family support guide for deportation." />
+  <meta property="og:type" content="website" />
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', sans-serif;
+      background: #fafafa;
+      color: #2c2c2c;
+      line-height: 1.7;
+    }
+    
+    header {
+      background: white;
+      padding: 50px 20px;
+      text-align: center;
+      border-bottom: 1px solid #e5e5e5;
+      position: relative;
+    }
+    
+    header h1 {
+      font-size: 2.4em;
+      font-weight: 600;
+      margin-bottom: 12px;
+      color: #1a1a1a;
+      letter-spacing: -0.5px;
+    }
+    
+    header p {
+      font-size: 1.1em;
+      color: #666;
+      font-weight: 400;
+    }
+    
+    .language-toggle {
+      position: absolute;
+      top: 25px;
+      right: 25px;
+      background: #f0f0f0;
+      border: 1px solid #ddd;
+      color: #333;
+      padding: 10px 16px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 0.9em;
+      font-weight: 500;
+      transition: all 0.3s;
+    }
+    
+    .language-toggle:hover {
+      background: #e8e8e8;
+      border-color: #999;
+    }
+    
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 50px 20px;
+    }
+    
+    .quick-links {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+      margin-bottom: 60px;
+    }
+    
+    .quick-link-card {
+      background: white;
+      padding: 30px;
+      border-radius: 8px;
+      border: 1px solid #e5e5e5;
+      transition: all 0.3s;
+      cursor: pointer;
+    }
+    
+    .quick-link-card:hover {
+      border-color: #999;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+      transform: translateY(-2px);
+    }
+    
+    .quick-link-card h3 {
+      color: #1a1a1a;
+      margin-bottom: 12px;
+      font-size: 1.25em;
+      font-weight: 600;
+    }
+    
+    .quick-link-card p {
+      font-size: 0.95em;
+      color: #666;
+      margin-bottom: 20px;
+      line-height: 1.6;
+    }
+    
+    .btn {
+      display: inline-block;
+      background: #333;
+      color: white;
+      padding: 11px 24px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 0.9em;
+      transition: all 0.3s;
+      border: 1px solid #333;
+    }
+    
+    .btn:hover {
+      background: #1a1a1a;
+      border-color: #1a1a1a;
+    }
+    
+    .section {
+      background: white;
+      padding: 40px;
+      margin-bottom: 40px;
+      border-radius: 8px;
+      border: 1px solid #e5e5e5;
+    }
+    
+    .section h2 {
+      color: #1a1a1a;
+      margin-bottom: 25px;
+      font-size: 1.9em;
+      font-weight: 600;
+      border-bottom: 2px solid #f0f0f0;
+      padding-bottom: 15px;
+    }
+    
+    .section h3 {
+      color: #1a1a1a;
+      margin-top: 30px;
+      margin-bottom: 15px;
+      font-size: 1.3em;
+      font-weight: 600;
+    }
+    
+    .step-list {
+      list-style: none;
+      counter-reset: step-counter;
+    }
+    
+    .step-list li {
+      counter-increment: step-counter;
+      margin-bottom: 25px;
+      padding-left: 55px;
+      position: relative;
+    }
+    
+    .step-list li:before {
+      content: counter(step-counter);
+      position: absolute;
+      left: 0;
+      top: 0;
+      background: #333;
+      color: white;
+      width: 45px;
+      height: 45px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 600;
+      font-size: 1.1em;
+    }
+    
+    .step-list li strong {
+      display: block;
+      color: #1a1a1a;
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+    
+    .step-list li {
+      color: #555;
+    }
+    
+    .warning-box {
+      background: #fffbf0;
+      border-left: 4px solid #d4a574;
+      padding: 22px;
+      margin: 25px 0;
+      border-radius: 6px;
+    }
+    
+    .warning-box strong {
+      color: #8b6f47;
+    }
+    
+    .resources-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+      margin-top: 25px;
+    }
+    
+    .resource-card {
+      background: #f9f9f9;
+      padding: 22px;
+      border-radius: 6px;
+      border: 1px solid #e5e5e5;
+    }
+    
+    .resource-card h4 {
+      color: #1a1a1a;
+      margin-bottom: 12px;
+      font-weight: 600;
+      font-size: 1.05em;
+    }
+    
+    .resource-card p {
+      font-size: 0.9em;
+      color: #666;
+      line-height: 1.7;
+    }
+    
+    .contact-card {
+      background: #f9f9f9;
+      padding: 22px;
+      border-radius: 6px;
+      margin: 15px 0;
+      border: 1px solid #e5e5e5;
+    }
+    
+    .contact-card strong {
+      display: block;
+      color: #1a1a1a;
+      margin-bottom: 8px;
+      font-weight: 600;
+    }
+    
+    .contact-card a {
+      color: #333;
+      text-decoration: none;
+      border-bottom: 1px solid #ddd;
+    }
+    
+    .contact-card a:hover {
+      border-bottom-color: #333;
+    }
+    
+    footer {
+      background: white;
+      color: #666;
+      text-align: center;
+      padding: 40px 20px;
+      font-size: 0.9em;
+      border-top: 1px solid #e5e5e5;
+    }
+    
+    footer strong {
+      display: block;
+      color: #1a1a1a;
+      margin-bottom: 8px;
+      font-weight: 600;
+    }
+    
+    .hide {
+      display: none;
+    }
+    
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 1.8em;
+      }
+      
+      .container {
+        padding: 30px 20px;
+      }
+      
+      .section {
+        padding: 25px;
+      }
+      
+      .language-toggle {
+        position: static;
+        margin-bottom: 20px;
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <button class="language-toggle" onclick="toggleLanguage()">ພາສາ ລາວ / Lao</button>
+  
+  <header>
+    <h1>Lao American Deportation Resource Hub</h1>
+    <p>Essential legal guidance and family support</p>
+  </header>
+
+  <div class="container">
+    
+    <!-- QUICK LINKS -->
+    <div class="quick-links">
+      <div class="quick-link-card">
+        <h3>⚖️ Legal Defense</h3>
+        <p>Understand your rights and legal options if facing deportation.</p>
+        <a href="#legal" class="btn">Learn More</a>
+      </div>
+      
+      <div class="quick-link-card">
+        <h3>📋 Document Checklist</h3>
+        <p>Essential documents needed for legal proceedings and resettlement.</p>
+        <a href="#documents" class="btn">View Checklist</a>
+      </div>
+      
+      <div class="quick-link-card">
+        <h3>👨‍👩‍👧 Family Support</h3>
+        <p>How families can help and what to do when a loved one is detained.</p>
+        <a href="#family" class="btn">Family Guide</a>
+      </div>
+      
+      <div class="quick-link-card">
+        <h3>🆘 Emergency Support</h3>
+        <p>Organizations and hotlines available 24/7 for immediate help.</p>
+        <a href="#emergency" class="btn">Get Help Now</a>
+      </div>
+    </div>
+
+    <!-- LEGAL SECTION -->
+    <div class="section" id="legal">
+      <h2>Legal Defense & Your Rights</h2>
+      
+      <p>If you are facing deportation to Laos, you have legal rights and options. Immigration attorneys recommend these steps:</p>
+      
+      <ul class="step-list">
+        <li>
+          <strong>Contact an Immigration Attorney Immediately</strong>
+          Request a credible fear interview and speak to an attorney BEFORE any government interviews or signing documents.
+        </li>
+        
+        <li>
+          <strong>Understand Your Options</strong>
+          Explore: pardon applications, habeas corpus petitions, stays of removal, humanitarian relief, and other legal avenues.
+        </li>
+        
+        <li>
+          <strong>File Motions & Appeals</strong>
+          Your attorney can file stays of removal, reopened cases, and appeals to delay or stop deportation.
+        </li>
+        
+        <li>
+          <strong>Medical & Hardship Documentation</strong>
+          Gather evidence of health conditions, family ties, and hardship to use in legal proceedings.
+        </li>
+        
+        <li>
+          <strong>Know Your Rights if Detained</strong>
+          You have the right to phone calls, legal representation, and to know why you're being detained.
+        </li>
+      </ul>
+      
+      <div class="warning-box">
+        <strong>⚠️ Important:</strong> Do NOT sign any documents without understanding them. Do NOT agree to "voluntary departure" without legal advice—this can be used against you.
+      </div>
+    </div>
+
+    <!-- DOCUMENTS SECTION -->
+    <div class="section" id="documents">
+      <h2>📋 Essential Documents Checklist</h2>
+      
+      <p>Gather these documents as soon as possible. They are critical for legal defense and resettlement:</p>
+      
+      <div class="resources-grid">
+        <div class="resource-card">
+          <h4>Personal Identity</h4>
+          <p>✓ Birth certificate<br>✓ Passport (Lao or US)<br>✓ State ID<br>✓ School records</p>
+        </div>
+        
+        <div class="resource-card">
+          <h4>Family Ties (US)</h4>
+          <p>✓ Marriage certificates<br>✓ Children's birth certificates<br>✓ Custody agreements<br>✓ Letters from family members</p>
+        </div>
+        
+        <div class="resource-card">
+          <h4>Medical & Social</h4>
+          <p>✓ Medical records<br>✓ Disability documentation<br>✓ Mental health records<br>✓ Proof of employment</p>
+        </div>
+        
+        <div class="resource-card">
+          <h4>Legal & Financial</h4>
+          <p>✓ Court documents<br>✓ Tax returns (last 3 years)<br>✓ Bank statements<br>✓ Lease or mortgage documents</p>
+        </div>
+        
+        <div class="resource-card">
+          <h4>Residency & Status</h4>
+          <p>✓ US green card<br>✓ Visa documents<br>✓ Refugee documentation<br>✓ Naturalization records</p>
+        </div>
+        
+        <div class="resource-card">
+          <h4>Character References</h4>
+          <p>✓ Letters from employers<br>✓ Community leader letters<br>✓ Religious leader letters<br>✓ Character references</p>
+        </div>
+      </div>
+      
+      <div class="warning-box">
+        <strong>💾 Urgent:</strong> Make copies of everything and store digitally (cloud backup). If you're detained, family members need these documents to help you.
+      </div>
+    </div>
+
+    <!-- FAMILY SUPPORT SECTION -->
+    <div class="section" id="family">
+      <h2>👨‍👩‍👧 What Families Can Do RIGHT NOW</h2>
+      
+      <p><strong>If your loved one is detained or facing deportation, here's exactly what you need to do:</strong></p>
+      
+      <ul class="step-list">
+        <li>
+          <strong>Find Out WHERE They Are</strong>
+          Call ICE (1-888-351-4024) to locate the detention facility and their case number.
+        </li>
+        
+        <li>
+          <strong>Hire an Immigration Attorney</strong>
+          This is THE most important step. Even if expensive, it's worth it. Contact legal aid organizations for low-cost help.
+        </li>
+        
+        <li>
+          <strong>Establish Power of Attorney</strong>
+          Get legal authority to handle finances, medical decisions, and property while they are detained/abroad.
+        </li>
+        
+        <li>
+          <strong>Secure Housing & Assets</strong>
+          Ensure the person's home, bank accounts, and possessions are protected and accessible to family.
+        </li>
+        
+        <li>
+          <strong>Apply for Sponsorship (If Needed)</strong>
+          Lao government has sponsorship programs for returning deportees. Family can be sponsors to support their resettlement.
+        </li>
+        
+        <li>
+          <strong>Connect with Community in Laos</strong>
+          Organizations have community networks in Laos that can help with resettlement support.
+        </li>
+      </ul>
+    </div>
+
+    <!-- EMERGENCY RESOURCES -->
+    <div class="section" id="emergency">
+      <h2>🆘 Emergency Contact & Resources</h2>
+      
+      <p><strong>If someone is detained RIGHT NOW, here's who to contact:</strong></p>
+      
+      <div class="contact-card">
+        <strong>ICE Detention Locator</strong>
+        📞 1-888-351-4024<br>
+        Find where your loved one is detained.
+      </div>
+      
+      <div class="contact-card">
+        <strong>National Immigrant Law Center (NILC)</strong>
+        🌐 <a href="https://www.nilc.org" target="_blank">www.nilc.org</a><br>
+        Immigration policy and resource guidance.
+      </div>
+      
+      <div class="contact-card">
+        <strong>PrYSM - Lao Deportation Toolkit</strong>
+        🌐 <a href="https://www.prysm.us/laodeportationtoolkit" target="_blank">www.prysm.us/laodeportationtoolkit</a><br>
+        Comprehensive resource specifically for Lao deportees.
+      </div>
+      
+      <div class="contact-card">
+        <strong>Southeast Asian Resource Action Center (SEARAC)</strong>
+        🌐 <a href="https://searac.org/resources-for-southeast-asian-refugees-facing-deportation/" target="_blank">searac.org</a><br>
+        Resources for Cambodia, Laos, Vietnam deportations.
+      </div>
+      
+      <div class="contact-card">
+        <strong>Asian Law Caucus</strong>
+        🌐 <a href="https://www.asianlawcaucus.org" target="_blank">www.asianlawcaucus.org</a><br>
+        Legal resources and guides for Southeast Asians.
+      </div>
+      
+      <div class="contact-card">
+        <strong>Southeast Asian Family Network (SEAFN)</strong>
+        🌐 <a href="https://www.seafn.org/deportation-resources/" target="_blank">www.seafn.org</a><br>
+        Deportation toolkit and community support.
+      </div>
+      
+      <h3>Finding Legal Help</h3>
+      <p>Look for <strong>free or low-cost immigration attorneys</strong> through:</p>
+      <ul style="margin-left: 25px; color: #555;">
+        <li><strong>Legal Aid organizations</strong> in your state (search: "[State] Legal Aid")</li>
+        <li><strong>Law school clinics</strong> that offer free legal assistance</li>
+        <li><strong>Nonprofit immigration organizations</strong> (PrYSM, SEARAC, SEAFN)</li>
+        <li><strong>Bar association referrals</strong> for sliding-scale attorneys</li>
+      </ul>
+    </div>
+
+    <!-- RESETTLEMENT IN LAOS -->
+    <div class="section">
+      <h2>🏘️ If Deportation Happens: Resettlement Support in Laos</h2>
+      
+      <p>If deportation cannot be prevented, organizations in Laos are available to help with resettlement:</p>
+      
+      <ul class="step-list">
+        <li>
+          <strong>Housing Assistance</strong>
+          Community networks in Laos help find housing and navigate the resettlement process.
+        </li>
+        
+        <li>
+          <strong>Job Placement & Skills Training</strong>
+          Organizations offer employment assistance and vocational training.
+        </li>
+        
+        <li>
+          <strong>Lao Citizenship & Permanent ID</strong>
+          Assistance with obtaining citizenship and official identification documents.
+        </li>
+        
+        <li>
+          <strong>Family Sponsorship Programs</strong>
+          Family members can sponsor and support the deportee's resettlement financially.
+        </li>
+        
+        <li>
+          <strong>Community & Social Support</strong>
+          Connection with other Lao Americans and community groups in Laos.
+        </li>
+      </ul>
+    </div>
+
+    <!-- SHARE THIS RESOURCE -->
+    <div class="section" style="text-align: center; background: #f9f9f9;">
+      <h2>📤 Share This Resource</h2>
+      <p style="margin-bottom: 20px; font-size: 1.05em;">If you know someone facing deportation, share this link with them and their family immediately.</p>
+      <p style="font-family: 'Monaco', monospace; background: white; padding: 18px; border-radius: 6px; overflow-wrap: break-word; border: 1px solid #e5e5e5; color: #333;">
+        lao-deportation-resource.netlify.app
+      </p>
+    </div>
+  </div>
+
+  <footer>
+    <strong>Lao American Deportation Resource Hub</strong>
+    <p>This site provides information only and is not legal advice. Always consult with a qualified immigration attorney.</p>
+    <p style="margin-top: 15px; color: #999;">Created to support Lao Americans facing detention and deportation | June 2026</p>
+  </footer>
+
+  <script>
+    function toggleLanguage() {
+      alert('Lao language version coming soon. Please contact us for Lao language support.');
+    }
+  </script>
+</body>
+</html>
